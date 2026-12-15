@@ -34,8 +34,5 @@ README.md file give you more documentation and information about a program. They
 ### ← main.py
 This is where you will write your main program.
 
-### ← heartDisease_2020_sampling.csv
-This csv file contains data on factors of heart disease. You can learn more about this dataset in your worksheet in Part 2: https://assets.ctfassets.net/idmfh0ehr6d7/3gBpyycY5ShWzLSG3GuH2K/cb483e835f1d29eeaa74d29d1453a9b8/Intro_to_Machine_Learning_Worksheets.pdf
-
 ### ← GWCutilities.py
 This file contains helper functions you can call in main.py.
